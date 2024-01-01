@@ -1,0 +1,81 @@
+<wpml-config>
+    <gutenberg-blocks>
+        <gutenberg-block type="content/accordion" translate="1">
+            <xpath>//*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6]</xpath>
+            <xpath>//p[@class='content-accordion__desc']</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/banner" translate="1">
+            <xpath>//img[@class='content-banner__img']/@alt</xpath>
+            <xpath>//*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6]</xpath>
+            <xpath>//p[@class='content-banner__desc']</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/button" translate="1">
+            <xpath>//a/@href</xpath>
+            <xpath>//a</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/countup" translate="1">
+            <xpath>//p</xpath>
+            <xpath>//h3</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/dheading-block" translate="1">
+            <xpath>//span</xpath>
+            <xpath>//a/@href</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/heading" translate="1">
+            <xpath>//span</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/icon" translate="1">
+            <xpath>//a/@href</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/icon-box" translate="1">
+            <xpath>//*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6]</xpath>
+            <xpath>//p</xpath>
+            <xpath>//a</xpath>
+            <xpath>//a/@href</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/maps" translate="1">
+            <xpath>//h3[@class="content-maps__title"]</xpath>
+            <xpath>//div[@class="content-maps__wrap__desc"]</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/pricing-table" translate="1">
+            <xpath>//span</xpath>
+            <xpath>//*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6]</xpath>
+            <xpath>//strike</xpath>
+            <xpath>//a/@href</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/container" translate="0"></gutenberg-block>
+        <gutenberg-block type="content/testimonial" translate="1">
+            <xpath>//*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6]</xpath>
+            <xpath>//a/@href</xpath>
+            <xpath>//p</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/video-box" translate="0"></gutenberg-block>
+        <gutenberg-block type="content/fancy-text" translate="1">
+            <xpath>//span</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/lottie" translate="1">
+            <xpath>//a/@href</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/modal" translate="1">
+            <xpath>//a/@href</xpath>
+            <xpath>//span</xpath>
+            <xpath>//h3[@class="content-modal-box-modal-title"]</xpath>
+            <xpath>//img[@class='content-modal-trigger-img']/@alt</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/image-separator" translate="1">
+            <xpath>//img/@alt</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/bullet-list" translate="1">
+            <xpath>//span</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/person" translate="1">
+            <xpath>//*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6]</xpath>
+			<xpath>//span[@class="content-person__desc"]</xpath>
+            <xpath>//img/@alt</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="content/content-switcher" translate="1">
+            <xpath>//*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6]</xpath>
+            <xpath>//div</xpath>
+        </gutenberg-block>
+    </gutenberg-blocks>
+</wpml-config>
